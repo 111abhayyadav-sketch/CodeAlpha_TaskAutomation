@@ -1,7 +1,7 @@
-# Automatic PNG File Organizer Using Python
+# Automatic Image Organizer Using Python
 
 ## Project Overview
-This project automatically organizes JPG images from the source_images folder into the organized_images folder using Python.
+This project automatically organizes PNG, JPG and JPEG images from the source_images folder into the organized_images folder using Python.
 
 ## Internship
 CodeAlpha Internship
@@ -15,7 +15,7 @@ Task Automation with Python Scripts
 - shutil
 
 ## How to Run
-1. Place PNG images inside the source_images folder.
+1. Place PNG, JPG or JPEG images inside the source_images folder.
 2. Open the project folder in VS Code.
 3. Run the following command in the terminal:
 
@@ -26,7 +26,7 @@ python main.py
 4. The images will be moved to the organized_images folder.
 
 ## Features
-- Automatically finds JPG images.
+- Automatically finds PNG, JPG and JPEG images.
 - Moves images into the organized_images folder.
 - Avoids overwriting files with the same name.
 
